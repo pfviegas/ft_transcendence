@@ -1,0 +1,8 @@
+CREATE DATABASE tournament_db;
+GRANT ALL PRIVILEGES ON DATABASE tournament_db TO postuser;
+
+CREATE DATABASE rps_db;
+GRANT ALL PRIVILEGES ON DATABASE rps_db TO postuser;
+
+CREATE DATABASE pong_db;
+GRANT ALL PRIVILEGES ON DATABASE pong_db TO postuser;
